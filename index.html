@@ -4,12 +4,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#941b2b">
-  <meta name="description" content="Jay JHO brings people together to help animals and people in need through community service.">
+
   <title>Jay JHO | Together in Service</title>
+
+  <meta name="description" content="Jay JHO is a volunteer-led initiative built on altruism, compassion and collective action for animal welfare and humanitarian assistance.">
+
+  <meta name="theme-color" content="#941b2b">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="assets/css/style.css">
@@ -17,510 +21,565 @@
 
 <body>
 
-  <!-- ANNOUNCEMENT -->
-  <div class="announcement">
-    Compassion in Action <span>•</span> Together for a Better Tomorrow
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    Compassion in Action • Together for a Better Tomorrow
   </div>
 
-  <!-- HEADER -->
-  <header class="header">
-    <a href="#home" class="brand">
-      <div class="brand-logo">JHO</div>
-      <div class="brand-text">
-        <strong>JAY JHO</strong>
-        <span>HELPING ORGANIZATIONS</span>
-      </div>
-    </a>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-container">
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
+      <a href="#home" class="brand" aria-label="Jay JHO Home">
+        <span class="brand-name">JAY JHO</span>
+        <span class="brand-subtitle">HELPING ORGANIZATIONS</span>
+      </a>
 
-    <nav class="navigation" id="navigation">
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#initiatives">Our Work</a>
-      <a href="#activities">Activities</a>
-      <a href="#contact">Contact</a>
-      <a href="#volunteer" class="nav-button">Join Us</a>
-    </nav>
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#mission">Our Mission</a>
+        <a href="#initiatives">Initiatives</a>
+        <a href="#activities">Activities</a>
+        <a href="#contact">Contact</a>
+        <a href="#volunteer" class="nav-cta">Join Us</a>
+      </nav>
+
+    </div>
   </header>
 
   <main>
 
-    <!-- HERO -->
-    <section class="hero" id="home">
-      <div class="hero-content">
-        <div class="eyebrow">
-          <span></span> SERVICE • HUMANITY • COMPASSION
-        </div>
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
 
-        <h1>
-          Together, We Can
-          <span>Make a Difference.</span>
-        </h1>
+        <div class="hero-content">
+          <span class="eyebrow">A MOVEMENT BUILT ON COMPASSION</span>
 
-        <p>
-          Every life matters. Jay JHO brings together people who believe
-          in helping animals, supporting people in need and creating
-          a more compassionate society.
-        </p>
+          <h1>
+            Small Acts of Kindness.
+            <span>Greater Change.</span>
+          </h1>
 
-        <div class="hero-buttons">
-          <a href="#volunteer" class="btn btn-primary">
-            Become a Volunteer <span>→</span>
-          </a>
+          <p>
+            We believe that compassion has the power to change lives.
+            Through collective efforts, we aim to support animals,
+            help people in need and encourage a culture of kindness.
+          </p>
 
-          <a href="#about" class="btn btn-outline">
-            Discover Jay JHO
-          </a>
-        </div>
+          <div class="hero-buttons">
+            <a href="#volunteer" class="btn btn-primary">
+              Become a Volunteer
+            </a>
 
-        <div class="hero-caption">
-          <span class="live-dot"></span>
-          A volunteer-led community initiative
-        </div>
-      </div>
+            <a href="#about" class="btn btn-outline">
+              Discover Our Purpose
+            </a>
+          </div>
 
-      <div class="hero-image">
-        <img
-          src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=1100&q=85"
-          alt="A dog receiving care"
-        >
-
-        <div class="image-label">
-          <span class="label-icon">♥</span>
-          <div>
-            <strong>Every Life Matters</strong>
-            <small>Care without boundaries</small>
+          <div class="hero-note">
+            <span class="note-dot"></span>
+            Volunteer-led initiative • Built on altruism
           </div>
         </div>
 
-        <div class="hero-stamp">
-          <strong>JHO</strong>
-          <span> सेवा </span>
+        <div class="hero-image">
+          <img
+            src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=1100&q=85"
+            alt="Dog receiving care and attention"
+          >
+          <div class="image-caption">
+            <strong>Kindness matters.</strong>
+            <span>Every life deserves compassion.</span>
+          </div>
         </div>
+
       </div>
     </section>
 
-    <!-- INTRO STRIP -->
-    <section class="intro-strip">
-      <div>
-        <span>01</span>
-        <strong>Animal Welfare</strong>
-      </div>
-      <div>
-        <span>02</span>
-        <strong>Humanity Care</strong>
-      </div>
-      <div>
-        <span>03</span>
-        <strong>Community Service</strong>
-      </div>
-      <div>
-        <span>04</span>
-        <strong>Volunteer Network</strong>
-      </div>
-    </section>
+    <!-- Core Motive -->
+    <section class="motive-section" id="motive">
+      <div class="container motive-content">
 
-    <!-- ABOUT -->
-    <section class="section about" id="about">
-      <div class="section-tag">ABOUT JAY JHO</div>
+        <span class="eyebrow">OUR CORE PHILOSOPHY</span>
 
-      <div class="section-heading">
         <h2>
-          A little kindness can
-          <span>change a life.</span>
+          Our Motive: To Spread
+          <span>Altruism 💪🏻</span>
         </h2>
 
         <p>
-          Jay JHO is a volunteer-led initiative built around a simple
-          belief: we should stand together to help those who cannot
-          always help themselves.
+          Altruism means selflessly caring about the well-being of others.
+          We believe in helping without expecting anything in return.
+          Through compassion, kindness and collective action, we aim
+          to create a positive difference in the lives of humans and animals.
         </p>
-      </div>
 
-      <div class="about-grid">
+        <div class="motive-highlight">
+          Helping others is not just an act. It is a responsibility.
+        </div>
+
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+
         <div class="about-image">
           <img
             src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=1000&q=85"
-            alt="Community volunteers working together"
-            loading="lazy"
+            alt="Volunteers working together"
           >
-          <div class="image-caption">
-            <strong>United by Service</strong>
-            <span>Working together, making a difference.</span>
-          </div>
         </div>
 
         <div class="about-content">
-          <h3>Our Purpose</h3>
-          <p>
-            We aim to bring together responsible individuals from
-            different backgrounds and locations to participate in
-            meaningful social service.
-          </p>
+          <span class="eyebrow">WHO WE ARE</span>
 
-          <div class="purpose-item">
-            <span>01</span>
-            <div>
-              <strong>Our Mission</strong>
-              <p>
-                To encourage organised community service for animals
-                and people facing difficult circumstances.
-              </p>
-            </div>
-          </div>
-
-          <div class="purpose-item">
-            <span>02</span>
-            <div>
-              <strong>Our Vision</strong>
-              <p>
-                A compassionate society where people come forward
-                to help others without discrimination.
-              </p>
-            </div>
-          </div>
-
-          <div class="purpose-item">
-            <span>03</span>
-            <div>
-              <strong>Our Values</strong>
-              <p>
-                Humanity, responsibility, transparency, inclusion
-                and respect for every life.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- INITIATIVES -->
-    <section class="section initiatives" id="initiatives">
-      <div class="section-tag">WHAT WE STAND FOR</div>
-
-      <div class="section-heading">
-        <h2>
-          Two priorities.
-          <span>One purpose.</span>
-        </h2>
-
-        <p>
-          Our initial focus is equally divided between animal welfare
-          and humanitarian assistance.
-        </p>
-      </div>
-
-      <div class="initiative-grid">
-
-        <article class="initiative-card animal">
-          <div class="initiative-number">01 / ANIMAL WELFARE</div>
-
-          <div class="initiative-symbol">♥</div>
-
-          <h3>Animal Care</h3>
+          <h2>
+            About <span>Jay JHO</span>
+          </h2>
 
           <p>
-            Helping animals in distress and encouraging responsible
-            care for every living being.
+            Jay JHO is a volunteer-led initiative built around the
+            belief that every individual can contribute to making
+            the world a better place.
           </p>
 
-          <ul>
-            <li>Feeding hungry animals</li>
-            <li>Supporting injured animals through veterinary referrals</li>
-            <li>Helping abandoned and vulnerable animals</li>
-            <li>Providing water and promoting animal welfare awareness</li>
-          </ul>
+          <p>
+            Our efforts focus on two important areas: animal welfare
+            and humanitarian assistance. We aim to bring together
+            compassionate individuals who are willing to contribute
+            their time, skills and efforts for meaningful causes.
+          </p>
 
-          <a href="#volunteer" class="card-link">
-            Join Animal Care <span>→</span>
+          <p>
+            We are working towards building a responsible and
+            collaborative volunteer network across India.
+          </p>
+
+          <a href="#initiatives" class="text-link">
+            Explore Our Initiatives →
           </a>
-        </article>
+        </div>
 
-        <article class="initiative-card humanity">
-          <div class="initiative-number">02 / HUMANITARIAN SERVICE</div>
+      </div>
+    </section>
 
-          <div class="initiative-symbol">✳</div>
+    <!-- Mission and Vision -->
+    <section class="section mission-section" id="mission">
+      <div class="container">
 
-          <h3>Humanity Care</h3>
-
+        <div class="section-heading">
+          <span class="eyebrow">OUR PURPOSE</span>
+          <h2>What We <span>Stand For</span></h2>
           <p>
-            Supporting individuals and families experiencing hardship
-            through community participation.
+            Our purpose is guided by compassion, responsibility
+            and the belief that collective action can create change.
           </p>
+        </div>
 
-          <ul>
-            <li>Food distribution</li>
-            <li>Helping elderly individuals</li>
-            <li>Supporting underprivileged communities</li>
-            <li>Distributing essential supplies</li>
-          </ul>
+        <div class="purpose-grid">
 
-          <a href="#volunteer" class="card-link">
-            Join Humanity Care <span>→</span>
-          </a>
-        </article>
+          <article class="purpose-card">
+            <div class="card-icon">🎯</div>
+            <h3>Our Mission</h3>
+            <p>
+              To encourage altruism and bring people together to
+              support animals and individuals facing difficult
+              circumstances through responsible volunteer action.
+            </p>
+          </article>
 
+          <article class="purpose-card">
+            <div class="card-icon">🌍</div>
+            <h3>Our Vision</h3>
+            <p>
+              To build a compassionate and connected volunteer
+              community across India where kindness, humanity
+              and animal welfare are valued.
+            </p>
+          </article>
+
+          <article class="purpose-card">
+            <div class="card-icon">❤️</div>
+            <h3>Our Values</h3>
+            <p>
+              Altruism, empathy, equality, integrity, respect,
+              teamwork and responsible action form the foundation
+              of our initiative.
+            </p>
+          </article>
+
+        </div>
       </div>
     </section>
 
-    <!-- HOW WE WORK -->
-    <section class="section process">
-      <div class="section-tag">OUR APPROACH</div>
+    <!-- Initiatives -->
+    <section class="section initiatives-section" id="initiatives">
+      <div class="container">
 
-      <div class="section-heading">
-        <h2>
-          From intention
-          <span>to action.</span>
-        </h2>
-        <p>
-          Responsible community service requires teamwork,
-          coordination and accountability.
-        </p>
-      </div>
-
-      <div class="process-grid">
-        <div class="process-card">
-          <span>01</span>
-          <h3>Identify</h3>
-          <p>Understand the needs of animals and people in our communities.</p>
+        <div class="section-heading">
+          <span class="eyebrow">WHERE WE FOCUS</span>
+          <h2>Our <span>Initiatives</span></h2>
+          <p>
+            We aim to contribute in two essential areas of welfare.
+          </p>
         </div>
 
-        <div class="process-card">
-          <span>02</span>
-          <h3>Coordinate</h3>
-          <p>Connect requests with available volunteers and suitable local partners.</p>
-        </div>
+        <div class="initiative-grid">
 
-        <div class="process-card">
-          <span>03</span>
-          <h3>Assist</h3>
-          <p>Provide appropriate help within our capacity and abilities.</p>
-        </div>
-
-        <div class="process-card">
-          <span>04</span>
-          <h3>Document</h3>
-          <p>Maintain honest records of activities and their outcomes.</p>
-        </div>
-      </div>
-
-      <div class="safety-notice">
-        <strong>Safety and responsibility</strong>
-        <p>
-          Jay JHO is not an emergency service. Urgent medical situations
-          and dangerous animal rescues should be referred to appropriate
-          emergency services and trained professionals.
-        </p>
-      </div>
-    </section>
-
-    <!-- ACTIVITIES -->
-    <section class="section activities" id="activities">
-      <div class="section-tag">OUR ACTIVITIES</div>
-
-      <div class="section-heading">
-        <h2>
-          Every action
-          <span>has meaning.</span>
-        </h2>
-
-        <p>
-          We will share verified community activities, volunteer
-          contributions and updates here.
-        </p>
-      </div>
-
-      <div class="activity-empty">
-        <div class="empty-symbol">+</div>
-        <h3>Our journey is beginning</h3>
-        <p>
-          Verified activity updates will be published here as
-          our initiatives develop.
-        </p>
-      </div>
-    </section>
-
-    <!-- VOLUNTEER -->
-    <section class="volunteer-section" id="volunteer">
-      <div class="volunteer-content">
-        <div class="section-tag light-tag">BE PART OF JAY JHO</div>
-
-        <h2>
-          Your time can
-          <span>make a difference.</span>
-        </h2>
-
-        <p>
-          Join our volunteer community and participate in activities
-          that support animals and people in need.
-        </p>
-
-        <div class="volunteer-benefits">
-          <div>✓ Participate according to your availability</div>
-          <div>✓ Choose your area of interest</div>
-          <div>✓ Connect with like-minded volunteers</div>
-          <div>✓ Contribute to community welfare</div>
-        </div>
-      </div>
-
-      <div class="volunteer-form-card">
-        <div class="form-heading">
-          <span>VOLUNTEER REGISTRATION</span>
-          <h3>Join our community</h3>
-          <p>Express your interest in volunteering.</p>
-        </div>
-
-        <form id="volunteerForm">
-
-          <label for="name">Full Name *</label>
-          <input type="text" id="name" name="name"
-            placeholder="Enter your name" required maxlength="100">
-
-          <label for="phone">Phone Number *</label>
-          <input type="tel" id="phone" name="phone"
-            placeholder="Enter your phone number" required maxlength="25">
-
-          <div class="form-row">
-            <div>
-              <label for="state">State *</label>
-              <input type="text" id="state" name="state"
-                placeholder="Your state" required maxlength="80">
+          <article class="initiative-card animal-card">
+            <div class="initiative-image">
+              <img
+                src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1000&q=85"
+                alt="Dogs together outdoors"
+                loading="lazy"
+              >
             </div>
 
-            <div>
-              <label for="city">City / District *</label>
-              <input type="text" id="city" name="city"
-                placeholder="Your city" required maxlength="100">
+            <div class="initiative-content">
+              <span class="initiative-number">01 / ANIMAL WELFARE</span>
+
+              <h3>Care for Animals</h3>
+
+              <p>
+                Promoting kindness and responsible support for
+                animals, including dogs, cats, cows, birds and
+                other animals in need.
+              </p>
+
+              <ul>
+                <li>Animal welfare awareness</li>
+                <li>Responsible feeding initiatives</li>
+                <li>Connecting animals in need with appropriate help</li>
+                <li>Supporting local animal welfare efforts</li>
+              </ul>
             </div>
+          </article>
+
+          <article class="initiative-card humanity-card">
+            <div class="initiative-image">
+              <img
+                src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=1000&q=85"
+                alt="People helping one another"
+                loading="lazy"
+              >
+            </div>
+
+            <div class="initiative-content">
+              <span class="initiative-number">02 / HUMANITARIAN ASSISTANCE</span>
+
+              <h3>Care for Humanity</h3>
+
+              <p>
+                Encouraging people to support individuals and
+                communities facing difficult circumstances.
+              </p>
+
+              <ul>
+                <li>Support for elderly individuals</li>
+                <li>Community assistance activities</li>
+                <li>Essential-needs support initiatives</li>
+                <li>Humanitarian awareness campaigns</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- How We Work -->
+    <section class="section process-section">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">OUR APPROACH</span>
+          <h2>How We Aim to <span>Work</span></h2>
+          <p>
+            Responsible action begins with understanding the need
+            and connecting it with appropriate support.
+          </p>
+        </div>
+
+        <div class="process-grid">
+
+          <div class="process-item">
+            <span class="process-number">01</span>
+            <h3>Identify</h3>
+            <p>
+              Understand the needs of individuals, animals
+              and local communities.
+            </p>
           </div>
 
-          <label for="interest">Area of Interest *</label>
-          <select id="interest" name="interest" required>
-            <option value="">Select an area</option>
-            <option>Animal Care</option>
-            <option>Humanity Care</option>
-            <option>Both</option>
-            <option>Digital and Social Media</option>
-            <option>Volunteer Coordination</option>
-          </select>
+          <div class="process-item">
+            <span class="process-number">02</span>
+            <h3>Verify</h3>
+            <p>
+              Review information and assess whether the
+              request is genuine and appropriate.
+            </p>
+          </div>
 
-          <label for="message">Tell us about yourself</label>
-          <textarea id="message" name="message" rows="3"
-            placeholder="Your skills, interests or availability"></textarea>
+          <div class="process-item">
+            <span class="process-number">03</span>
+            <h3>Coordinate</h3>
+            <p>
+              Connect with available volunteers and relevant
+              local organisations or professionals.
+            </p>
+          </div>
 
-          <label class="consent">
-            <input type="checkbox" required>
-            <span>I agree to be contacted regarding volunteer opportunities.</span>
-          </label>
+          <div class="process-item">
+            <span class="process-number">04</span>
+            <h3>Contribute</h3>
+            <p>
+              Support suitable activities and document
+              outcomes responsibly.
+            </p>
+          </div>
 
-          <button type="submit" class="btn btn-primary form-submit">
-            Submit Interest <span>→</span>
-          </button>
+        </div>
 
-          <p id="formMessage" class="form-message" role="status"></p>
+        <p class="process-disclaimer">
+          Activities depend on volunteer availability, verification
+          and appropriate local support. Emergency, medical and
+          animal-rescue situations should be handled by qualified
+          professionals and relevant authorities.
+        </p>
 
-          <small>
-            Front-end demonstration: information is not stored or sent.
-          </small>
-        </form>
       </div>
     </section>
 
-    <!-- CONTACT -->
-    <section class="section contact" id="contact">
-      <div class="section-tag">CONNECT WITH US</div>
+    <!-- Activities -->
+    <section class="section activities-section" id="activities">
+      <div class="container">
 
-      <div class="section-heading">
-        <h2>
-          Let's work
-          <span>together.</span>
-        </h2>
+        <div class="section-heading">
+          <span class="eyebrow">OUR JOURNEY</span>
+          <h2>Activities & <span>Updates</span></h2>
+          <p>
+            Follow our journey as we work towards meaningful
+            community participation.
+          </p>
+        </div>
+
+        <div class="empty-activities">
+          <div class="empty-icon">🤝</div>
+          <h3>Our Journey Begins Together</h3>
+          <p>
+            Updates about verified activities and initiatives
+            will be shared here as they take place.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Volunteer Section -->
+    <section class="section volunteer-section" id="volunteer">
+      <div class="container volunteer-container">
+
+        <div class="volunteer-content">
+          <span class="eyebrow">BE PART OF THE CHANGE</span>
+
+          <h2>
+            Your Time Can Make
+            <span>A Difference.</span>
+          </h2>
+
+          <p>
+            Join a community of individuals who believe in
+            kindness, responsibility and helping others.
+            Every contribution matters.
+          </p>
+
+          <a
+            href="https://chat.whatsapp.com/FP9gGUQMLOs5ahfb39Akdh?s=cl&p=a&iam=2"
+            class="btn btn-light"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Join Our WhatsApp Community
+          </a>
+        </div>
+
+        <div class="volunteer-form-card">
+          <h3>Volunteer Interest</h3>
+
+          <p>
+            This is a demonstration form and is not connected
+            to a database. Submitting it will not send or store
+            your information.
+          </p>
+
+          <form id="volunteerForm">
+
+            <div class="form-group">
+              <label for="volunteerName">Your Name</label>
+              <input
+                type="text"
+                id="volunteerName"
+                name="name"
+                placeholder="Enter your name"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="volunteerEmail">Email Address</label>
+              <input
+                type="email"
+                id="volunteerEmail"
+                name="email"
+                placeholder="Enter your email"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="volunteerState">State</label>
+              <input
+                type="text"
+                id="volunteerState"
+                name="state"
+                placeholder="Enter your state"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="volunteerInterest">Area of Interest</label>
+              <select
+                id="volunteerInterest"
+                name="interest"
+                required
+              >
+                <option value="">Select an area</option>
+                <option value="Animal Welfare">Animal Welfare</option>
+                <option value="Humanitarian Assistance">
+                  Humanitarian Assistance
+                </option>
+                <option value="Both">Both</option>
+                <option value="Other">Other Support</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit">
+              Submit Interest
+            </button>
+
+            <p id="formMessage" class="form-message" aria-live="polite"></p>
+
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">GET IN TOUCH</span>
+          <h2>Let's Connect <span>Together</span></h2>
+          <p>
+            Have an idea, want to volunteer or wish to learn
+            more about Jay JHO? Connect with our community.
+          </p>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon">💬</div>
+
+          <h3>Join the Jay JHO Community</h3>
+
+          <p>
+            Connect with our volunteer community and stay
+            informed about our initiatives.
+          </p>
+
+          <a
+            href="https://chat.whatsapp.com/FP9gGUQMLOs5ahfb39Akdh?s=cl&p=a&iam=2"
+            class="btn btn-primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Connect on WhatsApp
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+        <a href="#home" class="brand footer-logo">
+          <span class="brand-name">JAY JHO</span>
+          <span class="brand-subtitle">HELPING ORGANIZATIONS</span>
+        </a>
 
         <p>
-          Interested in volunteering or learning more about Jay JHO?
-          Connect with our community.
+          A volunteer-led initiative working to encourage
+          altruism, animal welfare and humanitarian assistance.
         </p>
       </div>
 
-      <div class="contact-card">
-        <div class="contact-icon">JHO</div>
-        <h3>Jay JHO</h3>
-        <p>Helping Organizations</p>
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <a href="#about">About Us</a>
+        <a href="#mission">Our Mission</a>
+        <a href="#initiatives">Initiatives</a>
+        <a href="#activities">Activities</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Get Involved</h3>
+        <a href="#volunteer">Volunteer</a>
+        <a href="#contact">Contact</a>
 
         <a
           href="https://chat.whatsapp.com/FP9gGUQMLOs5ahfb39Akdh?s=cl&p=a&iam=2"
           target="_blank"
           rel="noopener noreferrer"
-          class="btn btn-primary"
         >
-          Join WhatsApp Community <span>↗</span>
+          WhatsApp Community
         </a>
       </div>
-    </section>
 
-    <!-- FINAL CTA -->
-    <section class="final-cta">
-      <div>
-        <span>ONE COMMUNITY. MANY ACTS OF KINDNESS.</span>
-        <h2>Let's make humanity stronger.</h2>
-      </div>
-
-      <a href="#volunteer" class="btn btn-light">
-        Join Jay JHO <span>→</span>
-      </a>
-    </section>
-
-  </main>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="footer-main">
-      <div class="footer-about">
-        <a href="#home" class="brand footer-brand">
-          <div class="brand-logo">JHO</div>
-          <div class="brand-text">
-            <strong>JAY JHO</strong>
-            <span>HELPING ORGANIZATIONS</span>
-          </div>
-        </a>
-
-        <p>
-          Bringing people together to support animals, help people
-          in need and encourage responsible community service.
-        </p>
-      </div>
-
-      <div class="footer-links">
-        <h4>Explore</h4>
-        <a href="#about">About Us</a>
-        <a href="#initiatives">Our Work</a>
-        <a href="#activities">Activities</a>
-      </div>
-
-      <div class="footer-links">
-        <h4>Get Involved</h4>
-        <a href="#volunteer">Volunteer</a>
-        <a href="#contact">Contact</a>
-        <a href="https://chat.whatsapp.com/FP9gGUQMLOs5ahfb39Akdh?s=cl&p=a&iam=2"
-          target="_blank" rel="noopener noreferrer">WhatsApp Community</a>
-      </div>
     </div>
 
-    <div class="footer-bottom">
-      <p>© <span id="currentYear"></span> Jay JHO. All rights reserved.</p>
-      <p>Volunteer-led initiative · Currently unregistered</p>
-    </div>
+    <div class="container footer-bottom">
+      <p>
+        © <span id="currentYear"></span> Jay JHO.
+        All rights reserved.
+      </p>
 
-    <div class="legal-note">
-      Jay JHO is currently an unregistered volunteer-led initiative.
-      It is not represented as a registered NGO, trust, society or
-      Section 8 company. Activities and assistance depend on available
-      volunteers and local capacity.
+      <p>
+        Currently a volunteer-led initiative and not a registered
+        legal entity.
+      </p>
+
+      <p class="footer-motto">
+        Our Motive: To Spread Altruism 💪🏻
+      </p>
     </div>
   </footer>
 
